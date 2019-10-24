@@ -1,0 +1,1 @@
+[Loops](https://hackerrank-challenge-pdfs.s3.amazonaws.com/18929-30-loops-English?AWSAccessKeyId=AKIAJ4WZFDFQTZRGO3QA&Expires=1571940491&Signature=jyc93d6I6s3Q%2Fkdpt%2F8qSJbjdWY%3D&response-content-disposition=inline%3B%20filename%3D30-loops-English.pdf&response-content-type=application%2Fpdf)
