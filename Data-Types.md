@@ -1,0 +1,1 @@
+[ Data Types](https://hackerrank-challenge-pdfs.s3.amazonaws.com/18663-30-data-types-English?AWSAccessKeyId=AKIAJ4WZFDFQTZRGO3QA&Expires=1571939434&Signature=n%2FFrqPD5I6ZW7%2B5NLx2%2FnGv3ENs%3D&response-content-disposition=inline%3B%20filename%3D30-data-types-English.pdf&response-content-type=application%2Fpdf)
