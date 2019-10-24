@@ -1,0 +1,1 @@
+[Dictionaries and Maps](https://hackerrank-challenge-pdfs.s3.amazonaws.com/17161-30-dictionaries-and-maps-English?AWSAccessKeyId=AKIAJ4WZFDFQTZRGO3QA&Expires=1571942734&Signature=ShxMl6EhTmRInZL8DPzil7s1RqI%3D&response-content-disposition=inline%3B%20filename%3D30-dictionaries-and-maps-English.pdf&response-content-type=application%2Fpdf)
