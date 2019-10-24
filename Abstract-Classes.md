@@ -1,0 +1,1 @@
+[ Abstract Classes](https://hackerrank-challenge-pdfs.s3.amazonaws.com/17166-30-abstract-classes-English?AWSAccessKeyId=AKIAJ4WZFDFQTZRGO3QA&Expires=1571945072&Signature=67YhUTMcd%2BVohqPpGl83wlz%2BeUI%3D&response-content-disposition=inline%3B%20filename%3D30-abstract-classes-English.pdf&response-content-type=application%2Fpdf)
