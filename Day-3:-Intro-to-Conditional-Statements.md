@@ -1,1 +1,0 @@
-[Day 3](https://hackerrank-challenge-pdfs.s3.amazonaws.com/17156-30-conditional-statements-English?AWSAccessKeyId=AKIAJ4WZFDFQTZRGO3QA&Expires=1571940223&Signature=UufEFNxR9c6WzXzbezNWuZydcPI%3D&response-content-disposition=inline%3B%20filename%3D30-conditional-statements-English.pdf&response-content-type=application%2Fpdf)
