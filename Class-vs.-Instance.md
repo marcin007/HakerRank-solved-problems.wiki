@@ -1,0 +1,1 @@
+[Class vs. Instance](https://hackerrank-challenge-pdfs.s3.amazonaws.com/17157-30-class-vs-instance-English?AWSAccessKeyId=AKIAJ4WZFDFQTZRGO3QA&Expires=1571940266&Signature=9VnLhVwhjml0FOlxodhSgF76JAE%3D&response-content-disposition=inline%3B%20filename%3D30-class-vs-instance-English.pdf&response-content-type=application%2Fpdf)
