@@ -1,0 +1,1 @@
+[Operators](https://hackerrank-challenge-pdfs.s3.amazonaws.com/17155-30-operators-English?AWSAccessKeyId=AKIAJ4WZFDFQTZRGO3QA&Expires=1571940113&Signature=NkTgD4BWoFS50PGybrFrVHVmW4A%3D&response-content-disposition=inline%3B%20filename%3D30-operators-English.pdf&response-content-type=application%2Fpdf)
