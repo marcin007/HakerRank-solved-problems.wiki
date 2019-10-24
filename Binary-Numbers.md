@@ -1,0 +1,1 @@
+[Binary Numbers](https://hackerrank-challenge-pdfs.s3.amazonaws.com/19001-30-binary-numbers-English?AWSAccessKeyId=AKIAJ4WZFDFQTZRGO3QA&Expires=1571943301&Signature=eTb7vq8VcFe8YeW%2FEju06KKfQTc%3D&response-content-disposition=inline%3B%20filename%3D30-binary-numbers-English.pdf&response-content-type=application%2Fpdf)
