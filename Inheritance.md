@@ -1,0 +1,1 @@
+[Inheritance](https://hackerrank-challenge-pdfs.s3.amazonaws.com/17165-30-inheritance-English?AWSAccessKeyId=AKIAJ4WZFDFQTZRGO3QA&Expires=1571944674&Signature=52eMnNxWMG7DvlfVXQ5GkUlg6qc%3D&response-content-disposition=inline%3B%20filename%3D30-inheritance-English.pdf&response-content-type=application%2Fpdf)
