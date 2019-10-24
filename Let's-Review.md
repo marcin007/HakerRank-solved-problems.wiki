@@ -1,0 +1,1 @@
+[Let's Review](https://hackerrank-challenge-pdfs.s3.amazonaws.com/18927-30-review-loop-English?AWSAccessKeyId=AKIAJ4WZFDFQTZRGO3QA&Expires=1571940702&Signature=ipPAtiI0i6E5qgOLlUimokow2OE%3D&response-content-disposition=inline%3B%20filename%3D30-review-loop-English.pdf&response-content-type=application%2Fpdf)
