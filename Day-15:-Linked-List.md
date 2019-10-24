@@ -1,0 +1,1 @@
+[Day 15](https://hackerrank-challenge-pdfs.s3.amazonaws.com/17168-30-linked-list-English?AWSAccessKeyId=AKIAJ4WZFDFQTZRGO3QA&Expires=1571945794&Signature=JHg3EMhlhK%2BRrfHiD93m5W1HM9w%3D&response-content-disposition=inline%3B%20filename%3D30-linked-list-English.pdf&response-content-type=application%2Fpdf)
