@@ -1,0 +1,1 @@
+![](https://hackerrank-challenge-pdfs.s3.amazonaws.com/17100-30-hello-world-English?AWSAccessKeyId=AKIAJ4WZFDFQTZRGO3QA&Expires=1571936507&Signature=9mvMTEeOw5YxbrZt0FGgt9JrvwQ%3D&response-content-disposition=inline%3B%20filename%3D30-hello-world-English.pdf&response-content-type=application%2Fpdf)
