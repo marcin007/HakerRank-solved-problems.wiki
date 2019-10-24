@@ -1,0 +1,1 @@
+[Day 16: Exceptions - String to Integer](https://hackerrank-challenge-pdfs.s3.amazonaws.com/19071-30-exceptions-string-to-integer-English?AWSAccessKeyId=AKIAJ4WZFDFQTZRGO3QA&Expires=1571949469&Signature=enWzxXa9pWxCRsS64QHZ8eZRQEU%3D&response-content-disposition=inline%3B%20filename%3D30-exceptions-string-to-integer-English.pdf&response-content-type=application%2Fpdf)
