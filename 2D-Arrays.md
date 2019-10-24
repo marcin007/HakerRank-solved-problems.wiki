@@ -1,0 +1,1 @@
+[2D Arrays](https://hackerrank-challenge-pdfs.s3.amazonaws.com/17164-30-2d-arrays-English?AWSAccessKeyId=AKIAJ4WZFDFQTZRGO3QA&Expires=1571944513&Signature=56voOfDGB13H4SqnZ6F183Nikcg%3D&response-content-disposition=inline%3B%20filename%3D30-2d-arrays-English.pdf&response-content-type=application%2Fpdf)
