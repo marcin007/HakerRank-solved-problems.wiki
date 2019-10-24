@@ -1,0 +1,1 @@
+[Day 14: Scope](https://hackerrank-challenge-pdfs.s3.amazonaws.com/17167-30-scope-English?AWSAccessKeyId=AKIAJ4WZFDFQTZRGO3QA&Expires=1571945291&Signature=PkF01TEio6INvQ4j4KrKxS36%2BFM%3D&response-content-disposition=inline%3B%20filename%3D30-scope-English.pdf&response-content-type=application%2Fpdf)
