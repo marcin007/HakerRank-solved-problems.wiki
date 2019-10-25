@@ -1,0 +1,1 @@
+[Day 17: More Exceptions](https://hackerrank-challenge-pdfs.s3.amazonaws.com/17170-30-more-exceptions-English?AWSAccessKeyId=AKIAJ4WZFDFQTZRGO3QA&Expires=1572017296&Signature=qBYCY2jmm1sbl9FRjQYTXFtV8M4%3D&response-content-disposition=inline%3B%20filename%3D30-more-exceptions-English.pdf&response-content-type=application%2Fpdf)
