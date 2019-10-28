@@ -1,0 +1,1 @@
+[Day 18: Queues and Stacks](https://hackerrank-challenge-pdfs.s3.amazonaws.com/17171-30-queues-stacks-English?AWSAccessKeyId=AKIAJ4WZFDFQTZRGO3QA&Expires=1572292760&Signature=MjB5Dm%2B0THpl2vwS%2FRRzgBA8Rh0%3D&response-content-disposition=inline%3B%20filename%3D30-queues-stacks-English.pdf&response-content-type=application%2Fpdf)
